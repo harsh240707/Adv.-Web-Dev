@@ -220,23 +220,146 @@
 // })
 
 
-const p=new Promise((res, rej)=>{
-    let done=false
-    setTimeout(()=>{
-        if(done){
-        res("Work is done")
-        }else{
-        rej("Work is not done")
-        }
-    },5000)
-})
+// const p=new Promise((res, rej)=>{
+//     let done=false
+//     setTimeout(()=>{
+//         if(done){
+//         res("Work is done")
+//         }else{
+//         rej("Work is not done")
+//         }
+//     },5000)
+// })
 
-p.then((msg)=>{
-    console.log(msg)
-}).catch((err)=>{
-    console.log(err)
-}).finally(()=>{
-    console.log("Finally Block")
-})
+// p.then((msg)=>{
+//     console.log(msg)
+// }).catch((err)=>{
+//     console.log(err)
+// }).finally(()=>{
+//     console.log("Finally Block")
+// })
+// doHomework().then((msg)=>{
+//     console.log(msg)
+//     return eatDinner()
+// }).then((msg)=>{
+//     console.log(msg)
+//     return gotoPlayground()
+// }).then((msg)=>{
+//     console.log(msg)
+// }).catch((err)=>{
+//     console.log(err)
+// }).finally(()=>{
+//     console.log("Go to sleep")
+// })
+// function orderFood(){
+//     return new Promise((res,rej)=>{
+//         setTimeout(()=>{
+//             console.log("Food Ordered")
+//             res()
+//         },2000)
+//     })
+// }
+// function prepareFood(){
+//     return new Promise((res,rej)=>{
+//         setTimeout(()=>{
+//             console.log("Food Prepared")
+//             res()
+//         },2000)
+//     })
+// }
+// function deliverFood(){
+//     return new Promise((res,rej)=>{
+//         setTimeout(()=>{
+//             console.log("Food Delivered")
+//             res()
+//         },2000)
+//     })
+// }
+// async function order(){
+//     await orderFood()
+//     await prepareFood()
+//     await deliverFood()
+// }
+// order()
+// console.log("First Line")
+// try{
+//     let sample=234
+//     console.log(sample)
+//     console.log("Line after sample")
+// }catch(e){
+//     console.log(e)
+//     let age=16
+//     if(age<18){
+//         throw new Error("You are not eligible to vote")
 
-console.log(p)
+// }catch(e){
+//     console.warn(e)
+//     console.log("Last Line")
+// }
+
+
+// async function getData(){
+//     try{
+//         const response=await fetch("https://dummyjson.com/products/200")
+//         if(response.ok==false){
+//             throw new Error("Something went wrong")
+//         }
+//         const data=await response.json()
+//         console.log(data)
+//         // console.log(data.products[0].title)
+//         data.products.forEach((products)=>{
+//             console.log(products.title)
+//         })
+//     }catch(err){
+//         console.log(err)
+//     }finally{
+//         console.log("Finally block")
+//     }
+// }
+// getData()
+
+// async function sendData(){ 
+//     const response=await fetch("https://dummyjson.com/products/add",{ 
+//         method: 'POST',
+//         headers:{
+//             "Content-Type":"application/json"
+//         },
+//         body:JSON.stringify({
+//             title:"New Product" ,
+//             description:"This is a new product",
+//             price:100,
+//             discountPercentage:10,
+//             rating:4.5,
+//             stock:50, 
+//             brand:"ABC",
+//             category:"Electronics"
+//         })
+//     })
+
+//     const data = await response.json()
+//     console.log(data)
+
+// }
+
+// sendData()
+
+localStorage.setItem("name","Alex")
+localStorage.setItem("age",45)
+
+console.log(localStorage.getItem("name"))
+console.log(localStorage.getItem("age"))
+
+localStorage.setItem("name","John")
+
+localStorage.removeItem("name")
+console.log(localStorage.getItem("name"))
+
+console.log(sessionStorage.getItem("name"))
+console.log(sessionStorage.getItem("age"))
+
+
+
+
+
+
+ 
